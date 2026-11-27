@@ -1,13 +1,20 @@
 <?php
 class Sabor{
+
+    public $id;     
     public $nome;
     public $preco;
     public $estoque;
 
-    public function __construct($nome ,$preco,$estoque){
+    public function __construct($id,$nome ,$preco,$estoque){
+    $this->id = $id;
     $this->nome = $nome;
     $this->preco = $preco;
     $this->estoque = $estoque;
+    }
+
+    public function getid(){
+        return $this->id;
     }
 
      public function getNome() {
