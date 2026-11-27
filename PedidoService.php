@@ -20,6 +20,7 @@ class PedidoService
     }
     function getforma_pagamento(){
         return $this->forma_pagamento;
+        
     }
 
 

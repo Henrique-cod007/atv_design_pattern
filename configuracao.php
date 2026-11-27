@@ -2,7 +2,7 @@
 class Configuracao
 {
 private static $instancia = null;
-public $nomeSorveteria = 'Café Aroma';
+public $nomeSorveteria = 'ice Aroma';
 public $pedidoMinimo = 8.00;
 public $telefoneSorveteri = 11977914430;
 public $horarioFuncionamento = '11:00 a 22:00';
